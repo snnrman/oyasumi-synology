@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.log
+*.csv
+*.tsv
+*.local
+.env*
+/data/
+/tests/tmp*/
